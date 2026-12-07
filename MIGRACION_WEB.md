@@ -25,7 +25,7 @@ Referencias de partida. [Repositorio del sitio](https://github.com/naitsirCsineD
 | 2. Entorno | Firebase CLI instalado y build local reproducible. | Realizado en el equipo operativo. Falta validar el segundo computador. |
 | 3. Hosting | Configuración local, carpeta aislada `dist/`, encabezados, redirect legado y 404. | Activado en `danubio-geociencias`. Facturación desactivada y sin cuenta de facturación asociada. |
 | 4. Vista previa | Emulador local, vista previa temporal en Firebase y revisión del usuario. | Vista previa aprobada por el titular. |
-| 5. Dominio | Conectar `danubio-geociencias.com` y redirigir `www` una vez que se disponga de la zona DNS. | Dominio con guion confirmado por el titular. No consta registrado a la fecha de consulta. |
+| 5. Dominio | Conectar `danubiogeociencias.com` y redirigir `www` al dominio raíz. | Configurado en Firebase. Acceso, respaldo completo y cambios web en Squarespace pendientes. |
 | 6. Código privado | Publicar Firebase, verificar el dominio, decidir la retirada de GitHub Pages y cambiar la visibilidad del código. | Pendiente de aprobación del corte. La automatización requiere autorización específica. |
 | 7. Seguridad y recuperación | Revisar archivos servidos, validar el correo, probar recuperación y guardar evidencia. | Pruebas locales disponibles. Aceptación de producción pendiente. |
 
@@ -42,6 +42,6 @@ Registrar el ID de proyecto, sitio y versión de Hosting aprobados, la URL tempo
 
 El usuario aprobó la vista previa de Firebase y luego confirmó `cbasic@danubiogeociencias.com` como correo de consultas. La versión con ese correo está publicada y verificada en el [canal definitivo de Firebase](https://danubio-geociencias.web.app/). La prueba local confirmó el destinatario y la composición del borrador en español e inglés. El visitante envía la consulta desde su aplicación de correo.
 
-El registro de `danubio-geociencias.com` es la dependencia para el corte del dominio. Ver [Configuración DNS](CONFIGURACION_DNS.md).
+El titular confirmó usar el dominio actual sin guion. El acceso a su zona DNS en Squarespace y el respaldo completo son las dependencias para el corte. Ver [Configuración DNS](CONFIGURACION_DNS.md).
 
 [Infraestructura](INFRAESTRUCTURA.md) · [DNS y reversión](CONFIGURACION_DNS.md) · [Publicación y recuperación](PROCEDIMIENTO_PUBLICACION.md)

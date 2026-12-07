@@ -60,7 +60,7 @@ npm.cmd run build
 firebase.cmd deploy --only hosting --project $fbProject
 ```
 
-Verificar el resultado en la URL de producción devuelta por Firebase y registrar la versión previa y la nueva en Hosting. Una vez registrado el dominio elegido `danubio-geociencias.com`, aplicar el plan DNS de esa zona usando solo los datos de la consola y un respaldo exacto. El correo permanece en `danubiogeociencias.com`. Confirmar el dominio principal, HTTPS, redirección de `www`, la carta de servicios, ambos perfiles y correo. Cambiar la visibilidad del repositorio cuando la publicación nueva esté aceptada. [Configuración DNS](CONFIGURACION_DNS.md).
+Verificar el resultado en la URL de producción devuelta por Firebase y registrar la versión previa y la nueva en Hosting. Aplicar el plan DNS de `danubiogeociencias.com` tras respaldar su zona en Squarespace. Usar los valores exactos de Firebase y conservar los registros de correo de esa misma zona. Confirmar el dominio principal, HTTPS, redirección de `www`, la carta de servicios, ambos perfiles y correo. Cambiar la visibilidad del repositorio cuando la publicación nueva esté aceptada. [Configuración DNS](CONFIGURACION_DNS.md).
 
 ## Recuperar
 

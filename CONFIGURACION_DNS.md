@@ -2,9 +2,9 @@
 
 ## Dominio elegido para la web
 
-El titular confirmó **danubio-geociencias.com**, con guion, y su variante **www.danubio-geociencias.com** para el sitio. La consulta del 7 de diciembre de 2026 devolvió RDAP 404 en el registro `.com` y DNS NXDOMAIN para el dominio raíz. Antes del corte hace falta registrar el dominio y acceder a su zona DNS. [Consulta del registro .com](https://rdap.verisign.com/com/v1/domain/danubio-geociencias.com) · [Referencia RDAP de Verisign](https://www.verisign.com/news-insights/registration-data-access-protocol/help/).
+El titular confirmó el uso de **danubiogeociencias.com**, el dominio vigente administrado en Squarespace. El sitio en producción está publicado en el [canal definitivo de Firebase](https://danubio-geociencias.web.app/). Firebase Hosting tiene configurados el dominio raíz y la redirección de **www.danubiogeociencias.com** hacia el dominio principal. Los cambios en Squarespace quedan pendientes hasta obtener el respaldo de la zona y aplicar el corte web.
 
-El correo de consultas, `cbasic@danubiogeociencias.com`, permanece en el dominio existente **sin guion**. Su zona se documenta a continuación como referencia y se mantiene independiente de la nueva web.
+Google Workspace se mantiene en la misma zona. El formulario prepara solicitudes para `cbasic@danubiogeociencias.com`.
 
 ## Estado observado del dominio existente
 
@@ -23,17 +23,19 @@ Consulta de DNS público realizada el 7 de diciembre de 2026. Los TTL de esta ta
 
 Fuente de observación. [DNS público del dominio](https://dns.google/resolve?name=danubiogeociencias.com&type=A) · [Panel de Squarespace](https://account.squarespace.com/domains).
 
-## Registros de Firebase pendientes de obtener
+## Registros solicitados por Firebase
 
-Tras registrar el dominio con guion, abrir **Hosting → Añadir dominio personalizado** en el sitio Firebase ya validado. Usar `danubio-geociencias.com` como principal y, al añadir `www.danubio-geociencias.com`, seleccionar la opción de redirigir al dominio raíz. Para una migración con tráfico existente, comprobar si el asistente ofrece el flujo avanzado para validar el dominio y aprovisionar el certificado antes del cambio de tráfico. [Conectar un dominio personalizado en Firebase](https://firebase.google.com/docs/hosting/custom-domain).
+La API de Hosting indicó estos cambios para el sitio `danubio-geociencias`. Al momento de la consulta, la propiedad y el encaminamiento estaban pendientes y el certificado en validación.
 
-| Tipo | Host | Valor | TTL | Acción requerida | Justificación |
+| Tipo | Host en Squarespace | Valor | TTL en segundos | Acción requerida | Justificación |
 | --- | --- | --- | --- | --- | --- |
-| Tipo de verificación de Firebase | Host literal de la consola | Pendiente de la consola del proyecto | TTL sugerido por la consola o valor del panel | Agregar, si el asistente lo solicita | Verificar control del dominio o emitir el certificado. |
-| Tipo de encaminamiento de Firebase para el raíz | Host literal mostrado para `@` | Pendiente de la consola del proyecto | Valor confirmado antes del corte | Agregar o modificar los registros web que indique Firebase | Publicar el dominio principal. |
-| Tipo de encaminamiento de Firebase para `www` | Host literal mostrado para `www` | Pendiente de la consola del proyecto | Valor confirmado antes del corte | Agregar o modificar los registros web que indique Firebase | Enviar `www` a la redirección canónica. |
+| TXT | `@` | `hosting-site=danubio-geociencias` | 3600 propuesto | Agregar como TXT separado | Verifica la propiedad ante Firebase Hosting. |
+| A | `@` | `199.36.158.100` | 3600 propuesto | Agregar durante el corte | Dirige el dominio raíz a Firebase. |
+| A | `@` | `198.185.159.144`, `198.185.159.145`, `198.49.23.144`, `198.49.23.145` | 14400 observado | Retirar los cuatro registros web durante el corte | Retira el encaminamiento web anterior de Squarespace. |
+| CNAME | `www` | `danubio-geociencias.web.app` | 3600 propuesto | Cambiar el valor de la entrada existente durante el corte | Firebase redirige `www` con HTTPS al dominio raíz. |
+| CNAME | `www` | `ext-sq.squarespace.com.` | 14400 observado | Valor que se reemplaza en el corte | Permite restaurar la configuración web anterior. |
 
-Completar la tabla con datos de **ese** proyecto y gestionar los cambios en la zona del dominio con guion. Conservar MX, SPF, DKIM, DMARC, verificaciones de Google, otros registros asociados al correo y servidores de nombres. Una advertencia del asistente que involucre alguno de ellos requiere detener el cambio y solicitar autorización expresa.
+Mantener los registros de correo, verificaciones de Google y servidores de nombres. Firebase mostró el SPF existente como registro que se conserva. Si Squarespace agrupa registros, verificar su contenido antes de retirar cualquier preajuste y limitar el cambio a las filas web. [Conexión de un dominio a Firebase Hosting](https://firebase.google.com/docs/hosting/custom-domain).
 
 ## Respaldo y reversión
 
