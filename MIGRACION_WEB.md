@@ -23,8 +23,8 @@ Referencias de partida. [Repositorio del sitio](https://github.com/naitsirCsineD
 | --- | --- | --- |
 | 1. Diagnóstico | Revisión de Git, dependencias, sitio vigente, DNS público y exposición de datos. | Realizado. |
 | 2. Entorno | Firebase CLI instalado y build local reproducible. | Realizado en el equipo operativo. Falta validar el segundo computador. |
-| 3. Hosting | Configuración local, carpeta aislada `dist/`, encabezados, redirect legado y 404. | Preparado. Proyecto real pendiente de identificación. |
-| 4. Vista previa | Emulador local, vista previa temporal en Firebase y revisión del usuario. | Emulador disponible en `127.0.0.1:5000`. Vista previa remota pendiente de autenticación. |
+| 3. Hosting | Configuración local, carpeta aislada `dist/`, encabezados, redirect legado y 404. | Activado en `danubio-geociencias`. Facturación desactivada y sin cuenta de facturación asociada. |
+| 4. Vista previa | Emulador local, vista previa temporal en Firebase y revisión del usuario. | Vista previa remota verificada. Pendiente de revisión por el titular. |
 | 5. Dominio | Respaldar la zona, conectar el dominio raíz, redirigir `www` y comprobar HTTPS y correo. | Pendiente de vista previa aprobada y registros exactos del proyecto. |
 | 6. Código privado | Publicar Firebase, verificar el dominio, decidir la retirada de GitHub Pages y cambiar la visibilidad del código. | Pendiente de aprobación del corte. La automatización requiere autorización específica. |
 | 7. Seguridad y recuperación | Revisar archivos servidos, validar el correo, probar recuperación y guardar evidencia. | Pruebas locales disponibles. Aceptación de producción pendiente. |
@@ -34,12 +34,12 @@ Referencias de partida. [Repositorio del sitio](https://github.com/naitsirCsineD
 - Compilación de 12 archivos públicos y prueba negativa con un archivo temporal fuera de la lista. El empaquetado lo rechazó.
 - Emulador de Firebase Hosting en Windows. Se comprobó el juego de encabezados, la revalidación de caché, la redirección del nombre legado y el código HTTP 404 para archivos inexistentes o excluidos.
 - Se validaron 137 referencias internas en seis HTML, incluidas las anclas del catálogo. En Edge se probaron escritorio y móvil, ambos idiomas, la navegación del equipo y los perfiles, los marcadores de fotos y el formulario de contacto. La prueba de entrega real de correo queda pendiente de una dirección corporativa confirmada.
-- La prueba local usa HTTP. HTTPS, el certificado y la redirección del dominio corporativo se verificarán sobre Firebase después del corte aprobado.
+- La vista previa remota respondió por HTTPS y sirvió los 12 archivos del paquete exacto. Se verificaron los perfiles, encabezados, redirección legada y 404 para rutas inexistentes y archivos excluidos. Queda pendiente HTTPS del dominio corporativo tras el corte.
 
 ## Cierre de la migración
 
 Registrar el ID de proyecto, sitio y versión de Hosting aprobados, la URL temporal revisada, el commit desplegado y la fecha de corte. Validar HTTPS para el dominio raíz y la redirección de `www`. Pedir al usuario que confirme envío y recepción de correo. Verificar la visibilidad privada del código, la actualización desde el segundo computador y que el plan siga dentro del alcance económico autorizado. Conservar una versión y un respaldo DNS aptos para recuperación.
 
-La siguiente dependencia es iniciar sesión con la cuenta corporativa y revisar los proyectos accesibles. Si la cuenta no tiene un proyecto adecuado, la propuesta es **Danubio Geociencias** en plan Spark, sujeta a confirmación antes de crearlo.
+La siguiente dependencia es la aprobación de la [vista previa de Firebase](https://danubio-geociencias--revision-danubio-7cbqbh4h.web.app/). Esta versión corresponde al commit `867b64c` y vence el 14 de diciembre de 2026. Validar también la dirección pública del formulario antes de producción.
 
 [Infraestructura](INFRAESTRUCTURA.md) · [DNS y reversión](CONFIGURACION_DNS.md) · [Publicación y recuperación](PROCEDIMIENTO_PUBLICACION.md)

@@ -9,11 +9,11 @@ Codex en cada computador → repositorio privado en GitHub → carpeta de public
 | DNS | Squarespace administra la zona de `danubiogeociencias.com`. El dominio raíz será la URL canónica y `www` redirigirá a ella. |
 | Correo | Google Workspace permanece independiente del alojamiento web. |
 | Origen del código | `naitsirCsineD/danubio-geoscientia`. Mantener la publicación vigente durante la transición y cambiar la visibilidad después de comprobar Firebase. |
-| Hospedaje | Firebase Hosting en un proyecto de Danubio con Spark como opción propuesta. El ID y la cuenta se confirman tras autenticar. |
+| Hospedaje | Firebase Hosting en el proyecto y sitio `danubio-geociencias`. Se comprobó que no hay cuenta de facturación vinculada. |
 | Desarrollo | Usar una copia Git en un disco local de cada computador. Este equipo usa `C:/Users/Denis/source/repos/danubio-geoscientia`. Las carpetas sincronizadas quedan para respaldos ajenos al flujo de Git. |
 | Cambios | Vista previa y aprobación antes de promover una versión. Publicación manual al inicio. GitHub Actions queda sujeto a autorización. |
 
-Firebase Hosting permite mantener el código privado y servir públicamente solo los archivos del sitio. La facturación propuesta es Spark y está sujeta a sus cuotas vigentes. Un proyecto heredado con Blaze se revisará antes de cualquier despliegue. [Firebase Hosting](https://firebase.google.com/docs/hosting) · [Cuotas y precios](https://firebase.google.com/docs/hosting/usage-quotas-pricing).
+Firebase Hosting permite mantener el código privado y servir públicamente solo los archivos del sitio. El proyecto opera sin facturación vinculada y está sujeto a los límites del plan Spark. [Firebase Hosting](https://firebase.google.com/docs/hosting) · [Cuotas y precios](https://firebase.google.com/docs/hosting/usage-quotas-pricing).
 
 ## Límite de publicación
 

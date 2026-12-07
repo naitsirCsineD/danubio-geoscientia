@@ -42,6 +42,10 @@ firebase.cmd hosting:channel:deploy revision-danubio --expires 7d --project $fbP
 
 Compartir la URL devuelta por Firebase y anotar el proyecto, sitio, canal, commit y fecha. Confirmar si el proyecto contiene otros sitios antes de seleccionar el destino. Si hay varios, vincular únicamente el sitio aprobado mediante un target de Hosting antes de desplegar y usar ese target en los comandos. [Canales de vista previa](https://firebase.google.com/docs/hosting/test-preview-deploy).
 
+### Vista previa de Danubio
+
+El 7 de diciembre de 2026 se generó el canal `revision-danubio` para el proyecto y sitio `danubio-geociencias`. La revisión corresponde al commit `867b64c` y a la versión de Hosting `530092b67e2dda4e`. Vence el 14 de diciembre de 2026 a las 20:28 en Chile continental. La publicación de producción requiere aprobación de esta versión. [Abrir la vista previa](https://danubio-geociencias--revision-danubio-7cbqbh4h.web.app/).
+
 ## Publicar y ejecutar el corte
 
 Después de la aprobación, usar el mismo commit revisado y comprobar el estado del proyecto. Publicar únicamente Hosting.
