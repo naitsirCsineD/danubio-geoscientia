@@ -6,6 +6,7 @@
 
 - Preparación de Firebase Hosting con una carpeta de publicación limitada a los archivos web, página 404 y encabezados de seguridad.
 - Vista previa HTTPS del sitio en el canal temporal de Danubio, verificada contra el paquete de publicación.
+- Correo corporativo operativo en el bloque de contacto y como destino de las solicitudes del formulario.
 - Tarjeta y perfil bilingüe de Raúl Madariaga, socio especializado en GIS, bases de datos geológicas y modelamiento geológico.
 - Tarjeta bilingüe de Cristian Denis Basic Noguera en el equipo profesional y páginas individuales en español e inglés.
 - Formación, trayectoria, especialidades, investigación, herramientas y propuesta de valor, con enlaces al catálogo y al contacto comercial de Danubio.

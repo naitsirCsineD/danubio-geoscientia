@@ -57,8 +57,19 @@ async function initHome() {
   } else {
     console.error(catalog.reason);
   }
-  if (company.status === 'fulfilled') window.companyData = company.value;
-  else console.error(company.reason);
+  if (company.status === 'fulfilled') {
+    window.companyData = company.value;
+    const email = company.value.email;
+    if (email) {
+      const link = document.querySelector('#contact-email');
+      link.href = 'mailto:' + email;
+      link.textContent = email;
+      link.hidden = false;
+      document.querySelector('#contact-email-unavailable').hidden = true;
+    }
+  } else {
+    console.error(company.reason);
+  }
   bindProcess();
 }
 

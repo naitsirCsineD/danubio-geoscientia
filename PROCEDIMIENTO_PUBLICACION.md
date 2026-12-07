@@ -25,7 +25,7 @@ npm.cmd run preview
 
 Abrir `http://127.0.0.1:5000/`. El comando de vista previa usa el proyecto de demostración `demo-danubio` y vuelve a construir `dist/`. Revisar la portada, «Equipo profesional», ambos perfiles en ambos idiomas, enlaces a servicios y contacto, imágenes o iniciales, comportamiento en móvil y la página 404. Si el build señala contenido no listado en `dist/`, preservar ese archivo fuera de la salida y volver a construir. Ante un cambio intencional en los perfiles publicados, regenerar la carpeta de salida sin conservar rutas antiguas. Evitar guardar archivos de trabajo dentro de `dist/`.
 
-El contacto actual valida campos y prepara una solicitud mediante la aplicación local de correo cuando `email` está configurado en `data/company.json`. Validar ese destino con el usuario antes de producción y probar la apertura del borrador. La entrega de correo corresponde a la aplicación desde la que se envíe.
+El contacto actual valida campos y prepara una solicitud mediante la aplicación local de correo cuando `email` está configurado en `data/company.json`. El titular confirmó `cbasic@danubiogeociencias.com`. Se probó la composición del borrador con el destinatario exacto en ambos idiomas. La entrega de correo corresponde a la aplicación desde la que se envíe.
 
 ## Vista previa remota
 
@@ -56,7 +56,7 @@ npm.cmd run build
 firebase.cmd deploy --only hosting --project $fbProject
 ```
 
-Verificar el resultado en la URL de producción devuelta por Firebase y registrar la versión previa y la nueva en Hosting. Aplicar el plan DNS solo con los datos de la consola y un respaldo exacto de la zona. Confirmar el dominio principal, HTTPS, redirección de `www`, la carta de servicios, ambos perfiles y correo. Cambiar la visibilidad del repositorio cuando la publicación nueva esté aceptada. [Configuración DNS](CONFIGURACION_DNS.md).
+Verificar el resultado en la URL de producción devuelta por Firebase y registrar la versión previa y la nueva en Hosting. Una vez registrado el dominio elegido `danubio-geociencias.com`, aplicar el plan DNS de esa zona usando solo los datos de la consola y un respaldo exacto. El correo permanece en `danubiogeociencias.com`. Confirmar el dominio principal, HTTPS, redirección de `www`, la carta de servicios, ambos perfiles y correo. Cambiar la visibilidad del repositorio cuando la publicación nueva esté aceptada. [Configuración DNS](CONFIGURACION_DNS.md).
 
 ## Recuperar
 

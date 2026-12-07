@@ -2,12 +2,12 @@
 
 ## Arquitectura objetivo
 
-Codex en cada computador → repositorio privado en GitHub → carpeta de publicación revisada → Firebase Hosting → `danubiogeociencias.com`.
+Codex en cada computador → repositorio privado en GitHub → carpeta de publicación revisada → Firebase Hosting → `danubio-geociencias.com` tras registrar el dominio y verificarlo en Firebase.
 
 | Componente | Decisión |
 | --- | --- |
-| DNS | Squarespace administra la zona de `danubiogeociencias.com`. El dominio raíz será la URL canónica y `www` redirigirá a ella. |
-| Correo | Google Workspace permanece independiente del alojamiento web. |
+| DNS | Squarespace administra `danubiogeociencias.com`, sin guion. `danubio-geociencias.com`, con guion, es el dominio seleccionado para la web y su registro queda pendiente. El dominio raíz será la URL canónica. |
+| Correo | Google Workspace conserva el dominio sin guion. El formulario prepara un borrador dirigido a `cbasic@danubiogeociencias.com`. |
 | Origen del código | `naitsirCsineD/danubio-geoscientia`. Mantener la publicación vigente durante la transición y cambiar la visibilidad después de comprobar Firebase. |
 | Hospedaje | Firebase Hosting en el proyecto y sitio `danubio-geociencias`. Se comprobó que no hay cuenta de facturación vinculada. |
 | Desarrollo | Usar una copia Git en un disco local de cada computador. Este equipo usa `C:/Users/Denis/source/repos/danubio-geoscientia`. Las carpetas sincronizadas quedan para respaldos ajenos al flujo de Git. |

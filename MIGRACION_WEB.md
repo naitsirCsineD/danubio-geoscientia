@@ -8,7 +8,7 @@ Verificado el 7 de diciembre de 2026 en la copia operativa `C:/Users/Denis/sourc
 | --- | --- | --- |
 | Código | `naitsirCsineD/danubio-geoscientia`, repositorio público, rama `main`, revisión `473eaff` | GitHub Pages sigue sirviendo el sitio vigente mientras se prepara la migración. |
 | Aplicación | HTML, CSS, JavaScript y JSON estáticos. Portada y cuatro páginas individuales en español e inglés. | El alojamiento estático es suficiente. No se requieren compiladores de interfaz, base de datos ni funciones en la nube. |
-| Dominio | `danubiogeociencias.com` y `www.danubiogeociencias.com` devuelven HTTPS 200 con título «Próximamente». | La situación publicada puede mantenerse durante las pruebas en Firebase. |
+| Dominio existente | `danubiogeociencias.com` y `www.danubiogeociencias.com` devuelven HTTPS 200 con título «Próximamente». | El dominio sin guion conserva Google Workspace. |
 | DNS y correo | NS de Squarespace y MX de Google Workspace. Se observaron SPF en el dominio y TXT en el selector DKIM `google`. | El cambio se limita a los registros web que indique Firebase. |
 | Herramientas | Node.js 24.14.0, npm 11.9.0 y Git 2.50.1.windows.1. Firebase CLI 15.38.1 instalado durante la preparación. | La construcción y las pruebas locales pueden reproducirse en Windows. |
 | Firebase | No había configuración del proyecto en el repositorio ni sesión de Firebase CLI en este equipo. | La existencia y el plan de un proyecto de Danubio se verifican con la cuenta corporativa. |
@@ -24,8 +24,8 @@ Referencias de partida. [Repositorio del sitio](https://github.com/naitsirCsineD
 | 1. Diagnóstico | Revisión de Git, dependencias, sitio vigente, DNS público y exposición de datos. | Realizado. |
 | 2. Entorno | Firebase CLI instalado y build local reproducible. | Realizado en el equipo operativo. Falta validar el segundo computador. |
 | 3. Hosting | Configuración local, carpeta aislada `dist/`, encabezados, redirect legado y 404. | Activado en `danubio-geociencias`. Facturación desactivada y sin cuenta de facturación asociada. |
-| 4. Vista previa | Emulador local, vista previa temporal en Firebase y revisión del usuario. | Vista previa remota verificada. Pendiente de revisión por el titular. |
-| 5. Dominio | Respaldar la zona, conectar el dominio raíz, redirigir `www` y comprobar HTTPS y correo. | Pendiente de vista previa aprobada y registros exactos del proyecto. |
+| 4. Vista previa | Emulador local, vista previa temporal en Firebase y revisión del usuario. | Vista previa aprobada por el titular. |
+| 5. Dominio | Conectar `danubio-geociencias.com` y redirigir `www` una vez que se disponga de la zona DNS. | Dominio con guion confirmado por el titular. No consta registrado a la fecha de consulta. |
 | 6. Código privado | Publicar Firebase, verificar el dominio, decidir la retirada de GitHub Pages y cambiar la visibilidad del código. | Pendiente de aprobación del corte. La automatización requiere autorización específica. |
 | 7. Seguridad y recuperación | Revisar archivos servidos, validar el correo, probar recuperación y guardar evidencia. | Pruebas locales disponibles. Aceptación de producción pendiente. |
 
@@ -40,6 +40,8 @@ Referencias de partida. [Repositorio del sitio](https://github.com/naitsirCsineD
 
 Registrar el ID de proyecto, sitio y versión de Hosting aprobados, la URL temporal revisada, el commit desplegado y la fecha de corte. Validar HTTPS para el dominio raíz y la redirección de `www`. Pedir al usuario que confirme envío y recepción de correo. Verificar la visibilidad privada del código, la actualización desde el segundo computador y que el plan siga dentro del alcance económico autorizado. Conservar una versión y un respaldo DNS aptos para recuperación.
 
-La siguiente dependencia es la aprobación de la [vista previa de Firebase](https://danubio-geociencias--revision-danubio-7cbqbh4h.web.app/). Esta versión corresponde al commit `867b64c` y vence el 14 de diciembre de 2026. Validar también la dirección pública del formulario antes de producción.
+El usuario aprobó la vista previa de Firebase y luego confirmó `cbasic@danubiogeociencias.com` como correo de consultas. La prueba local confirmó el destinatario y la composición del borrador en español e inglés. El visitante envía la consulta desde su aplicación de correo.
+
+El registro de `danubio-geociencias.com` es la dependencia para el corte del dominio. Ver [Configuración DNS](CONFIGURACION_DNS.md).
 
 [Infraestructura](INFRAESTRUCTURA.md) · [DNS y reversión](CONFIGURACION_DNS.md) · [Publicación y recuperación](PROCEDIMIENTO_PUBLICACION.md)
