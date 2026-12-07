@@ -30,6 +30,37 @@
       },
       "photo": "assets/team/cristian-basic.webp",
       "linkedin": ""
+    },
+    {
+      "id": "raul-madariaga",
+      "name": "Raúl Madariaga",
+      "initials": "RM",
+      "role": {
+        "es": "Analista Geológico Senior | Especialista en GIS y Bases de Datos Geológicas",
+        "en": "Senior Geological Analyst | GIS and Geological Database Specialist"
+      },
+      "summary": {
+        "es": "Más de 30 años de experiencia en minería, con especialización en la gestión y validación de información geológica, sistemas GIS y modelamiento geológico.",
+        "en": "More than 30 years of mining industry experience, specializing in geological data management and validation, GIS, and geological modeling."
+      },
+      "specialties": {
+        "es": [
+          "Bases de datos geológicas",
+          "GIS y análisis espacial",
+          "Modelamiento geológico 3D"
+        ],
+        "en": [
+          "Geological databases",
+          "GIS and spatial analysis",
+          "3D geological modeling"
+        ]
+      },
+      "page": {
+        "es": "equipo/raul-madariaga.html",
+        "en": "equipo/raul-madariaga.en.html"
+      },
+      "photo": "",
+      "linkedin": ""
     }
   ]
 }

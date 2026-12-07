@@ -54,9 +54,6 @@ async function initHome() {
     services = catalog.value;
     renderServices();
     renderChecks();
-    if (location.hash.startsWith('#servicio-')) {
-      document.getElementById(location.hash.slice(1))?.scrollIntoView();
-    }
   } else {
     console.error(catalog.reason);
   }
@@ -134,5 +131,17 @@ function bindProcess(){document.querySelectorAll('.process-step').forEach(el=>el
 document.querySelector('#contact-form')?.addEventListener('submit',e=>{e.preventDefault();const form=e.currentTarget;const data=new FormData(form);const email=window.companyData?.email||'';const message=document.querySelector('#form-message');if(!email){message.textContent=text('mailConfiguredError');return}const selected=data.getAll('services').join(', ')||'No especificado';const subject=encodeURIComponent(`${lang==='es'?'Solicitud técnica':'Technical request'} — ${data.get('project')||data.get('company')||data.get('name')}`);const body=encodeURIComponent(`Nombre: ${data.get('name')}\nEmpresa: ${data.get('company')}\nCorreo: ${data.get('email')}\nTeléfono: ${data.get('phone')}\nPaís: ${data.get('country')}\nProyecto: ${data.get('project')}\nServicios: ${selected}\n\nNecesidad:\n${data.get('need')}`);window.location.href=`mailto:${email}?subject=${subject}&body=${body}`});
 function icon(type){const symbols={terrain:'⌁',layers:'◇',inventory:'▦',verified:'✓',database:'▤',cube:'⬡',chart:'⌇',mine:'△',ai:'✦'};return `<span aria-hidden="true">${symbols[type]||'•'}</span>`}
 bindMenu();
-if (!profileId) initHome();
-loadTeam();
+if (profileId) {
+  loadTeam();
+} else {
+  Promise.all([initHome(), loadTeam()]).then(() => {
+    // Earlier sections can grow when their data loads, shifting the fragment target.
+    if (!location.hash) return;
+    requestAnimationFrame(() => {
+      // Wait for the new layout and the browser's scroll anchoring to settle.
+      requestAnimationFrame(() => {
+        document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' });
+      });
+    });
+  });
+}
