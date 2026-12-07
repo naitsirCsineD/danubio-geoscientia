@@ -1,0 +1,13 @@
+/dist/
+/.firebase/
+/.firebaserc
+/node_modules/
+firebase-debug*.log
+*-debug.log
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+desktop.ini

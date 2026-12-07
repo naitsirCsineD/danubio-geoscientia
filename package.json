@@ -1,0 +1,9 @@
+{
+  "name": "danubio-geoscientia",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/preparar-hosting.mjs",
+    "prepreview": "npm run build",
+    "preview": "firebase emulators:start --only hosting --project demo-danubio"
+  }
+}
