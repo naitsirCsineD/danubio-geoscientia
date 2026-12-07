@@ -46,6 +46,10 @@ Compartir la URL devuelta por Firebase y anotar el proyecto, sitio, canal, commi
 
 El 7 de diciembre de 2026 se generó el canal `revision-danubio` para el proyecto y sitio `danubio-geociencias`. La revisión corresponde al commit `867b64c` y a la versión de Hosting `530092b67e2dda4e`. Vence el 14 de diciembre de 2026 a las 20:28 en Chile continental. La publicación de producción requiere aprobación de esta versión. [Abrir la vista previa](https://danubio-geociencias--revision-danubio-7cbqbh4h.web.app/).
 
+### Publicación definitiva en Firebase
+
+El 7 de diciembre de 2026 se promovió la vista previa aprobada al canal definitivo. Después se integró el correo solicitado y se publicó la versión `0587ada88fde15a0`, correspondiente al commit `b9b3553`. Se verificaron los 12 archivos del paquete, el destinatario y la continuidad de los MX en el dominio sin guion. La versión previa `530092b67e2dda4e` queda registrada como punto de recuperación. [Sitio definitivo en Firebase](https://danubio-geociencias.web.app/).
+
 ## Publicar y ejecutar el corte
 
 Después de la aprobación, usar el mismo commit revisado y comprobar el estado del proyecto. Publicar únicamente Hosting.

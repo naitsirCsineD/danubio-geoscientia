@@ -40,7 +40,7 @@ Referencias de partida. [Repositorio del sitio](https://github.com/naitsirCsineD
 
 Registrar el ID de proyecto, sitio y versión de Hosting aprobados, la URL temporal revisada, el commit desplegado y la fecha de corte. Validar HTTPS para el dominio raíz y la redirección de `www`. Pedir al usuario que confirme envío y recepción de correo. Verificar la visibilidad privada del código, la actualización desde el segundo computador y que el plan siga dentro del alcance económico autorizado. Conservar una versión y un respaldo DNS aptos para recuperación.
 
-El usuario aprobó la vista previa de Firebase y luego confirmó `cbasic@danubiogeociencias.com` como correo de consultas. La prueba local confirmó el destinatario y la composición del borrador en español e inglés. El visitante envía la consulta desde su aplicación de correo.
+El usuario aprobó la vista previa de Firebase y luego confirmó `cbasic@danubiogeociencias.com` como correo de consultas. La versión con ese correo está publicada y verificada en el [canal definitivo de Firebase](https://danubio-geociencias.web.app/). La prueba local confirmó el destinatario y la composición del borrador en español e inglés. El visitante envía la consulta desde su aplicación de correo.
 
 El registro de `danubio-geociencias.com` es la dependencia para el corte del dominio. Ver [Configuración DNS](CONFIGURACION_DNS.md).
 
