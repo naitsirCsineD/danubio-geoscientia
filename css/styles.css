@@ -83,6 +83,21 @@
   font-size: .875rem;
 }
 
+.team-links {
+  margin-top: 20px;
+}
+
+.team-links li {
+  padding: 0;
+}
+
+.team-links a {
+  display: block;
+  padding: 8px 12px;
+  font-weight: 650;
+  text-underline-offset: 3px;
+}
+
 .team-link {
   margin-top: 20px;
   text-align: center;
@@ -274,6 +289,7 @@
   padding: 12px 0;
 }
 
+.team-links a:focus-visible,
 .team-card a:focus-visible,
 .profile-page a:focus-visible,
 .profile-page button:focus-visible {

@@ -9,8 +9,8 @@
   <meta property="og:description" content="Desde el terreno hasta el informe técnico.">
   <meta property="og:type" content="website">
   <title>Danubio Geoscientia | Geología, Ingeniería y Tecnología</title>
-  <link rel="stylesheet" href="css/styles.css">
-  <script defer src="js/main.js"></script>
+  <link rel="stylesheet" href="css/styles.css?v=equipo">
+  <script defer src="js/main.js?v=equipo"></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipContent">Ir al contenido</a>
@@ -120,8 +120,13 @@
     </section>
 
     <section id="equipo" class="section team-section">
-      <div class="section-heading reveal">
+      <div class="section-heading">
         <h2 data-i18n="teamTitle">Equipo profesional</h2>
+        <!-- Keep direct links available while the team data loads. -->
+        <ul id="team-links" class="profile-tags team-links" role="list">
+          <li><a href="equipo/cristian-basic.html" data-es="equipo/cristian-basic.html" data-en="equipo/cristian-basic.en.html">Cristian Denis Basic Noguera</a></li>
+          <li><a href="equipo/raul-madariaga.html" data-es="equipo/raul-madariaga.html" data-en="equipo/raul-madariaga.en.html">Raúl Madariaga</a></li>
+        </ul>
       </div>
       <div id="team-grid" class="team-grid"></div>
       <template id="team-card">

@@ -17,6 +17,7 @@
 ### Fixed
 
 - Los enlaces directos al equipo y a los servicios se ajustan después de cargar el contenido dinámico de la portada.
+- Los dos perfiles tienen un acceso directo al inicio de «Equipo profesional», disponible durante la carga de las tarjetas y visible en pantallas estrechas.
 
 ## [0.1.0] - 2026-11-26
 ### Added

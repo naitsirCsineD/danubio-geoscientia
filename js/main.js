@@ -5,15 +5,15 @@ let lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'e
 let services = [];
 let profiles = [];
 const processEs=['Diagnóstico inicial del proyecto','Evaluación de información histórica','Planificación de trabajos de exploración','Ejecución y supervisión de trabajos de terreno','Muestreo y gestión de muestras','Coordinación de análisis de laboratorio','Aseguramiento y control de calidad','Validación de bases de datos','Modelamiento geológico','Estimación y clasificación de recursos minerales','Estudios mineros, metalúrgicos y económicos, según corresponda','Elaboración del informe técnico','Coordinación de revisión y firma por Qualified Persons'];const processEn=['Initial project diagnosis','Historical information assessment','Exploration work planning','Field work execution and supervision','Sampling and sample management','Laboratory analysis coordination','Quality assurance and quality control','Database validation','Geological modeling','Mineral resource estimation and classification','Mining, metallurgical and economic studies, as applicable','Technical report preparation','Qualified Person review and signature coordination'];
-async function loadJSON(path) {
-  const response = await fetch(path);
+async function loadJSON(path, options) {
+  const response = await fetch(path, options);
   if (!response.ok) throw new Error('Unable to load ' + path);
   return response.json();
 }
 
 async function loadTeam() {
   try {
-    ({ profiles = [] } = await loadJSON(teamSource));
+    ({ profiles = [] } = await loadJSON(teamSource, { cache: "no-cache" }));
     if (profileId) {
       const profile = profiles.find(item => item.id === profileId);
       if (!profile) return;
@@ -72,6 +72,9 @@ function applyLanguage() {
     element.textContent = text(element.dataset.i18n);
   });
   document.querySelector('.main-nav').setAttribute('aria-label', text('navLabel'));
+  document.querySelectorAll('#team-links a').forEach(link => {
+    link.href = link.dataset[lang];
+  });
   const toggle = document.querySelector('#language-toggle');
   toggle.textContent = lang === 'es' ? 'EN' : 'ES';
   toggle.setAttribute('aria-label', lang === 'es' ? 'Cambiar a inglés' : 'Switch to Spanish');
