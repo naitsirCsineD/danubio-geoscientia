@@ -4,21 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#102f3a">
-  <meta name="description" content="Danubio Geoscientia ofrece servicios especializados e integrales de geología, estimación de recursos, ingeniería de minas y tecnología aplicada a minería.">
-  <meta property="og:title" content="Danubio Geoscientia">
+  <meta name="description" content="Danubio Geociencias ofrece servicios especializados e integrales de geología, estimación de recursos, ingeniería de minas y tecnología aplicada a minería.">
+  <meta property="og:title" content="Danubio Geociencias">
   <meta property="og:description" content="Desde el terreno hasta el informe técnico.">
   <meta property="og:type" content="website">
-  <title>Danubio Geoscientia | Geología, Ingeniería y Tecnología</title>
-  <link rel="stylesheet" href="css/styles.css?v=equipo">
-  <script defer src="js/main.js?v=equipo"></script>
+  <title>Danubio Geociencias | Geología, Ingeniería y Tecnología</title>
+  <link rel="stylesheet" href="css/styles.css?v=portada">
+  <script defer src="js/main.js?v=portada"></script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content" data-i18n="skipContent">Ir al contenido</a>
+  <a class="skip-link" href="#presentacion" data-i18n="skipContent">Ir al contenido</a>
   <header class="site-header" id="top">
     <div class="header-inner">
-      <a class="brand" href="#inicio" aria-label="Danubio Geoscientia, inicio">
+      <a class="brand" href="#inicio" aria-label="Danubio Geociencias, inicio">
         <span class="brand-mark" aria-hidden="true">DG</span>
-        <span><strong>DANUBIO</strong><small>GEOSCIENTIA</small></span>
+        <span><strong>DANUBIO</strong><small>GEOCIENCIAS</small></span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span><span class="sr-only" data-i18n="menuLabel">Menú</span></button>
       <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
@@ -35,13 +35,30 @@
   </header>
 
   <main id="main-content">
-    <section id="inicio" class="hero">
+    <section id="inicio" class="site-cover" aria-labelledby="cover-domain">
+      <picture class="site-cover-image">
+        <source media="(orientation: portrait) and (max-width: 1000px)" type="image/avif"
+                srcset="assets/images/lluta-portrait-640.avif 640w, assets/images/lluta-portrait-1000.avif 1000w"
+                sizes="max(100vw, calc((100svh - 69px) * 0.5625))" width="1000" height="1778">
+        <source type="image/avif"
+                srcset="assets/images/lluta-landscape-1600.avif 1600w, assets/images/lluta-landscape-2500.avif 2500w"
+                sizes="max(100vw, calc((100svh - 79px) * 1.778))" width="2500" height="1406">
+        <img src="assets/images/lluta-landscape-1600.jpg" width="1600" height="900"
+             alt="" fetchpriority="high" decoding="async">
+      </picture>
+      <p class="site-cover-domain" id="cover-domain">danubiogeociencias.com</p>
+      <a class="site-cover-link" href="#presentacion">
+        <span data-i18n="coverContinue">Conocer Danubio</span>
+      </a>
+    </section>
+
+    <section id="presentacion" class="hero" tabindex="-1">
       <div class="hero-grid">
         <div class="hero-content reveal">
           <p class="eyebrow" data-i18n="heroEyebrow">GEOLOGÍA · INGENIERÍA DE MINAS · TECNOLOGÍA</p>
-          <h1><span>DANUBIO</span><br>GEOSCIENTIA</h1>
+          <h1><span>DANUBIO</span><br>GEOCIENCIAS</h1>
           <p class="hero-tagline" data-i18n="tagline">Desde el terreno hasta el informe técnico.</p>
-          <p class="hero-intro" data-i18n="heroIntro">Danubio Geoscientia ofrece soluciones especializadas e integrales para la exploración, evaluación y desarrollo de proyectos mineros, integrando conocimiento geológico, ingeniería, geoestadística y tecnologías avanzadas para apoyar la toma de decisiones.</p>
+          <p class="hero-intro" data-i18n="heroIntro">Danubio Geociencias ofrece soluciones especializadas e integrales para la exploración, evaluación y desarrollo de proyectos mineros, integrando conocimiento geológico, ingeniería, geoestadística y tecnologías avanzadas para apoyar la toma de decisiones.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#servicios" data-i18n="exploreServices">Explorar nuestros servicios</a>
             <a class="button button-ghost" href="#contacto" data-i18n="requestProposal">Solicitar una propuesta técnica</a>
@@ -64,7 +81,7 @@
       </div>
       <div class="about-grid">
         <div class="about-copy reveal">
-          <p data-i18n="aboutLead">Danubio Geoscientia integra disciplinas técnicas y tecnología aplicada para acompañar proyectos mineros desde la obtención de información en terreno hasta la presentación de resultados técnicos.</p>
+          <p data-i18n="aboutLead">Danubio Geociencias integra disciplinas técnicas y tecnología aplicada para acompañar proyectos mineros desde la obtención de información en terreno hasta la presentación de resultados técnicos.</p>
           <p data-i18n="aboutText">Trabajamos con enfoque multidisciplinario, criterios profesionales independientes y trazabilidad documental, adaptando el alcance a las necesidades y al estado de desarrollo de cada proyecto.</p>
         </div>
         <div class="principles-grid reveal">
@@ -151,7 +168,7 @@
           <p class="eyebrow" data-i18n="contactEyebrow">Contacto comercial</p>
           <h2 data-i18n="contactTitle">Conversemos sobre su proyecto</h2>
           <p data-i18n="contactText">Indíquenos el alcance requerido y prepararemos una solicitud técnica inicial para su revisión.</p>
-          <div class="contact-meta"><strong>DANUBIO GEOSCIENTIA</strong><span data-i18n="contactUnavailable">Correo corporativo por configurar</span></div>
+          <div class="contact-meta"><strong>DANUBIO GEOCIENCIAS</strong><span data-i18n="contactUnavailable">Correo corporativo por configurar</span></div>
         </div>
         <form id="contact-form" class="contact-form reveal">
           <div class="form-row">
@@ -178,9 +195,11 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">DG</span><span><strong>DANUBIO</strong><small>GEOSCIENTIA</small></span></a>
+      <a class="brand footer-brand" href="#inicio"><span class="brand-mark" aria-hidden="true">DG</span><span><strong>DANUBIO</strong><small>GEOCIENCIAS</small></span></a>
       <p data-i18n="footerText">Consultoría técnica para exploración y desarrollo de proyectos mineros.</p>
-      <p class="version">Danubio Geoscientia — Website v0.1.0</p>
+      <p class="version">Danubio Geociencias — Website v0.1.0<br>
+        <a href="https://science.nasa.gov/earth/earth-observatory/lluta-river-chile-82296/">Lluta · NASA Earth Observatory</a>
+      </p>
     </div>
   </footer>
 </body>

@@ -1,18 +1,29 @@
-# Danubio Geoscientia — Website v0.1.0
+# Danubio Geociencias — Website v0.1.0
 
 Sitio corporativo estático desarrollado con HTML5, CSS3 y JavaScript. Compatible con GitHub Pages y sin backend.
 
 ## Vista local
 
-Abra `index.html` directamente o sirva la carpeta con una extensión de servidor local. Para evitar restricciones de carga de archivos JSON en algunos navegadores, se recomienda usar un servidor local.
+Sirva la raíz del repositorio por HTTP para que el navegador pueda cargar los archivos JSON de servicios, equipo y contacto.
 
 Ejemplo con Python:
 
 ```powershell
-py -m http.server 8080
+py -3 -m http.server 8765 --bind 127.0.0.1
 ```
 
-Luego abra `http://localhost:8080/`.
+Luego abra `http://127.0.0.1:8765/`.
+
+## Integración de la portada
+
+| Archivo | Cambio |
+| --- | --- |
+| `index.html` | Portada a la altura de la pantalla, con la misma navegación del sitio. «Conocer Danubio» lleva a `#presentacion` en la misma página. `#inicio` lleva a la portada. |
+| `css/styles.css` | Encuadre de la imagen, contraste del texto, transición al contenido corporativo, ajuste para la altura de la navegación fija y títulos legibles en pantallas estrechas. |
+| `js/main.js` | Traducción del enlace de la portada en español e inglés. |
+| `assets/images/lluta-*` | Encuadres de la misma imagen satelital en AVIF de 1600/2500 y 640/1000 píxeles de ancho, y respaldo JPEG. El navegador carga una sola versión. |
+
+La portada muestra el [valle del Lluta, Chile](https://science.nasa.gov/earth/earth-observatory/lluta-river-chile-82296/). Imagen de Jesse Allen y Robert Simmon para NASA Earth Observatory, a partir de datos del instrumento ALI de EO-1 del 19 de julio de 2012. Los archivos locales son recortes y versiones comprimidas del GeoTIFF publicado en la página de la imagen. NASA Earth Science permite la [reutilización comercial de sus imágenes con crédito](https://science.nasa.gov/earth/faq/), salvo excepciones identificadas en la fuente.
 
 ## Publicación en GitHub Pages
 
@@ -41,7 +52,7 @@ Para activar el correo, configure `email` con una dirección corporativa válida
 - Idioma por defecto: español.
 - Cambio funcional: español/inglés.
 - Sin imágenes externas ni servicios de pago requeridos.
-- El gráfico visual actual es abstracto y no representa datos reales.
+- Los gráficos de la presentación corporativa son abstractos.
 - La información de NI 43-101 no declara certificación ni Qualified Persons sin validación.
 
 ## Limitaciones pendientes

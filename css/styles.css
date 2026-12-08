@@ -321,3 +321,130 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Portada fotográfica */
+:root {
+  --site-header-height: 79px;
+}
+
+.site-cover,
+#presentacion {
+  scroll-margin-top: var(--site-header-height);
+}
+
+#presentacion {
+  position: relative;
+}
+
+#presentacion::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 72px;
+  background: linear-gradient(var(--petroleum), transparent);
+  pointer-events: none;
+}
+
+.site-cover {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-rows: 1fr auto 1fr;
+  justify-items: center;
+  gap: 16px;
+  min-height: calc(100vh - var(--site-header-height));
+  min-height: calc(100svh - var(--site-header-height));
+  padding: 24px 16px max(20px, env(safe-area-inset-bottom));
+  background: var(--petroleum);
+  color: var(--white);
+  text-align: center;
+}
+
+.site-cover-image,
+.site-cover::after {
+  position: absolute;
+  inset: 0;
+}
+
+.site-cover-image {
+  z-index: -2;
+}
+
+.site-cover-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.site-cover::after {
+  content: "";
+  z-index: -1;
+  background: linear-gradient(180deg,
+    rgba(10, 22, 26, .24),
+    rgba(10, 22, 26, .48) 50%,
+    rgba(16, 47, 58, .42) 72%,
+    var(--petroleum));
+}
+
+.site-cover-domain {
+  grid-row: 2;
+  max-width: 100%;
+  margin: 0;
+  font-size: clamp(22px, 3.3vw, 51px);
+  font-weight: 400;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, .65);
+}
+
+.site-cover-link {
+  grid-row: 3;
+  align-self: end;
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 3px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-cover-link::after {
+  content: "";
+  width: 9px;
+  height: 9px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.site-cover-link:hover {
+  color: var(--gold);
+}
+
+.site-cover-link:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+@media (max-width: 1050px) {
+  :root {
+    --site-header-height: 69px;
+  }
+}
+
+@media (max-width: 680px) {
+  #presentacion .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #presentacion h1 {
+    font-size: clamp(34px, 12vw, 48px);
+  }
+
+  #servicios .section-heading h2 {
+    font-size: clamp(32px, 10vw, 38px);
+    overflow-wrap: anywhere;
+  }
+}
